@@ -273,9 +273,9 @@ body {
   stroke-width: 1;
 }
 
-.bar--prospects { fill: #6a7483; }
-.bar--leads { fill: #7a8493; }
-.bar--customers { fill: #c3c8d1; }
+.bar--prospects { fill: #3b82f6; }
+.bar--leads { fill: #f59e0b; }
+.bar--customers { fill: #22c55e; }
 
 .tooltip {
   position: absolute;
